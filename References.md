@@ -1,6 +1,4 @@
-# References
-
-## Second Screen Usecases
+# Second Screen Usecases
   - MosaiQ News Reader (by SNU)
    - http://shinia.net/
   - KT 모바일 전자 지갑 'Clip'
@@ -10,7 +8,7 @@
   - EUROMEME
    - http://mediascapeproject.eu/euromeme.html
 
-## Web APIs
+# Web APIs
  - WebGL
    https://get.webgl.org/get-a-webgl-implementation/
  - Service Worker
