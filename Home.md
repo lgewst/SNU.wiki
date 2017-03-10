@@ -1,6 +1,16 @@
-Second Screen 선행 기술을 활용한 웹 앱 개발
+References
 
-* Related Web APIs
+* Second Screen Usecases
+  - MosaiQ News Reader (by SNU)
+   - http://shinia.net/
+  - KT 모바일 전자 지갑 'Clip'
+   - 관련 기사 : http://www.sedaily.com/NewsView/1ODAI2SAXT
+  - BlackJack (Google TV)
+   - http://www.informit.com/articles/article.aspx?p=2021960
+  - EUROMEME
+   - http://mediascapeproject.eu/euromeme.html
+
+* Web APIs
  - WebGL
    https://get.webgl.org/get-a-webgl-implementation/
  - Service Worker
