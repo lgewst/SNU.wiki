@@ -13,25 +13,26 @@ Web Socket 통신을 위하여 클라우드와 socket.io 연결 및 메세지 �
     MILE.init();
 
 ### **MILE.send (type, message)**
-
-연결된 다른 기기에 메세지 전송
-
 * type: 메세지의 종류. 웹 앱 개발자가 메세지 타입 정의 가능 (eg, "chat", "notice" ...)
 * message: 메세지의 텍스트 데이터로 실제 주고 받는 메세지 내용
 
-    MILE.send("chat", "Hello Mindless Framework!");
+연결된 다른 기기에 메세지 전송
+
+     MILE.send("chat", "Hello Mindless Framework!");
 
 ### **MILE.on (type, callback)**
-
-연결된 다른 기기로부터 수신한 메세지 처리
-
 * type: 메세지의 종류. 웹 앱 개발자가 메세지 타입 정의 가능 (eg, "chat", "notice" ...)
 * callback: 메세지가 수신되었을 때 실행되는 콜백 함수
+
+연결된 다른 기기로부터 수신한 메세지 처리
 
     var showMessage = function(data) {
       console.log("Received Message: " + data);
     }
     MILE.on("chat", showMessage);
+
+
+
 
 # Examples
 ## Example. Simple Chatting Demo
