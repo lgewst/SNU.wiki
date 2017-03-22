@@ -6,11 +6,14 @@ Mindless Framework을 이용하면 Cloud 혹은 local 연결을 통한 타 기�
 
 # Interfaces
 ## Web APIs
-* init
+* MILE.init()
+Web Socket 통신을 위하여 클라우드와 socket.io 연결 및 메세지 전송 가능 환경 구축
 
-* send
+* MILE.send (type, message)
+연결된 다른 기기에 메세지 전송
 
-* on
+* MILE.on (type, callback)
+연결된 다른 기기로부터 수신 받은 메세지 처리
 
 ## Message
 ### **Type**
