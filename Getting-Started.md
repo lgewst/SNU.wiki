@@ -7,14 +7,15 @@ Mindless Framework is a
 ### Web APIs
 
 ### Message
-#### Data Type
+#### **Data Type**
 클라이언트와 서버간 주고 받는 메세지는 type, data 두 개의 데이터를 가집니다.
+
     var message = {type: _message_type, data: _data_type};
 
 * type: 메세지의 종류
 * data: 메세지의 텍스트 데이터로, 실제 주고 받는 메세지의 내용
 
-#### Type
+#### **Type**
 Mindless Framework 내에서 정의된 메세지의 종류입니다. (추후 확장 가능)
 * $mile_id: 마일 웹 앱 처음 실행시 해당 앱에 부여된 고유 id를 보내주는 메세지
 * $mile_primary: Primary 기기에서 실행된 앱에 MileURL를 보내서 출력하도록 해주는 메세지
