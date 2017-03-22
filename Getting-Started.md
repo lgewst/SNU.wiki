@@ -1,17 +1,14 @@
 # Overview
 Mindless Framework is a 
 
-# Introduction
-
 # Key Concepts
 
 # Interfaces
 
 
 # Examples
-
-`<!DOCTYPE html>
-<html>
+    <!DOCTYPE html>
+    <html>
 <head>
 <link rel="stylesheet" href="style.css">
 <script src="socket.io-1.2.0.js"></script>
@@ -52,4 +49,4 @@ MILE.on("chat", function(data) {
     <div id="url"></div>
   </div>
 </body>
-</html>`
+</html>
