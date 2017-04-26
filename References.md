@@ -1,12 +1,12 @@
 # Second Screen Usecases
   - MosaiQ News Reader (by SNU)
-   - http://shinia.net/
+    - http://shinia.net/
   - KT 모바일 전자 지갑 'Clip'
-   - 관련 기사 : http://www.sedaily.com/NewsView/1ODAI2SAXT
+    - 관련 기사 : http://www.sedaily.com/NewsView/1ODAI2SAXT
   - BlackJack (Google TV)
-   - http://www.informit.com/articles/article.aspx?p=2021960
+    - http://www.informit.com/articles/article.aspx?p=2021960
   - EUROMEME
-   - http://mediascapeproject.eu/euromeme.html
+    - http://mediascapeproject.eu/euromeme.html
 
 # Web APIs
  - WebGL
