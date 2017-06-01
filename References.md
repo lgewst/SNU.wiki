@@ -33,4 +33,7 @@
    - https://webscreens.github.io/demo/
    - https://googlechrome.github.io/samples/presentation-api/
  - Web Audio API
-   - https://www.html5rocks.com/en/tutorials/webaudio/intro/ 
+   - https://www.html5rocks.com/en/tutorials/webaudio/intro/
+ - Web Share API
+   - 사용 가이드: https://developers.google.com/web/updates/2016/10/navigator-share
+   - 브라우저 지원 현황: https://www.chromestatus.com/features/5668769141620736
